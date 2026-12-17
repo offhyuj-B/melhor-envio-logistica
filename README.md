@@ -46,3 +46,52 @@ Este sistema resolve esse cenário oferecendo:
 ├── ARCHITECTURE.md      # Documentação da arquitetura do sistema
 ├── DESIGN.md            # Diretrizes de interface e design
 └── .env.example         # Modelo de variáveis de ambiente
+```
+
+---
+
+## 🚀 Como rodar localmente
+
+```bash
+# 1. Clone o repositório
+git clone [https://github.com/offhyuj-B/melhor-envio-logistica.git](https://github.com/offhyuj-B/melhor-envio-logistica.git)
+
+# 2. Acesse a pasta do projeto
+cd melhor-envio-logistica
+
+# 3. Instale as dependências
+npm install
+
+# 4. Configure as variáveis de ambiente
+# Copie o arquivo .env.example para .env.local e preencha suas chaves
+cp .env.example .env.local
+
+# 5. Inicie o servidor de desenvolvimento
+npm run dev
+```
+
+Acesse `http://localhost:3000` no navegador.
+
+---
+
+## 🔐 Variáveis de Ambiente (`.env.local`)
+
+Baseado no arquivo `.env.example`, configure as seguintes variáveis:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=sua_url_do_supabase
+NEXT_PUBLIC_SUPABASE_ANON_KEY=sua_chave_anon_do_supabase
+SUPABASE_SERVICE_ROLE_KEY=sua_service_role_key
+TOMTOM_API_KEY=sua_chave_api_tomtom
+NEXT_PUBLIC_TOMTOM_API_KEY=sua_chave_publica_tomtom
+ROUTE_ORIGIN_LAT=-23.550520
+ROUTE_ORIGIN_LNG=-46.633308
+```
+
+---
+
+## 👤 Autor
+
+Desenvolvido por **Danilo Brambilla**
+- GitHub: [@offhyuj-B](https://github.com/offhyuj-B)
+- Contato: `offhyuj@gmail.com`
